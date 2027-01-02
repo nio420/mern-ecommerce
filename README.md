@@ -271,14 +271,11 @@ Role-based access control
 
 Multi-vendor support
 
-👨‍💻 Author
+## Author
 
-Naimul Islam Omit
-🎓 BSc in Computer Science & Engineering
-💼 Full-Stack MERN Developer
-🌐 Portfolio: https://nio420.github.io/Portfolio
+**Naimul Islam Omit**, Full Stack Developer
 
-🐙 GitHub: https://github.com/nio420
+[Portfolio](https://naimulislamomit.com) | [LinkedIn](https://www.linkedin.com/in/md-naimul-islam-omit-b521011a1/) | [Email](mailto:naimulislamomit548@gmail.com)
 
 ⭐ Final Note
 
